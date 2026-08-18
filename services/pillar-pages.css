@@ -2,3 +2,5 @@
 .porch-page .hero::before{background:linear-gradient(90deg,rgba(51,40,25,.96),rgba(51,40,25,.4)),url("../images/project-3.jpg") center/cover no-repeat}
 
 .btn-ghost{background:transparent;color:var(--brown);border-color:var(--brown)}.btn-ghost:hover{background:var(--brown);color:#fff}
+
+.photo-grid.two-up{grid-template-columns:repeat(2,1fr)}.photo-grid.two-up figure:nth-child(1),.photo-grid.two-up figure:nth-child(5){grid-row:auto}@media(max-width:580px){.photo-grid.two-up{grid-template-columns:1fr}}
